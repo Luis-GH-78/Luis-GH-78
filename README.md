@@ -1,84 +1,32 @@
-# 👋 Hi, I'm Luis  
-**Student & Self-Taught Backend Developer (Python 🐍)**
+# Luis González
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Luis-GH-78&label=Profile%20Views&color=0e75b6&style=flat" />
-</p>
+**Desarrollo de software · Java, Python y SQL**
 
----
+Soy estudiante de desarrollo de software. Me interesa el backend y, en particular, cómo traducir reglas de negocio a código que se pueda probar. Trabajo con Java y MySQL en aplicaciones de escritorio y con Python y Flask en proyectos web.
 
-## 👨‍💻 About Me
+## Proyectos destacados
 
-I am a **student and self-taught backend developer focused on Python**, with experience building web applications using **Flask** and **relational databases**.  
+### [Gestor de tareas y recordatorios](https://github.com/Luis-GH-78/task-manager-java)
 
-I have worked on:
-- User authentication systems (login)
-- CRUD operations
-- Backend logic and database integration
-- Basic frontend with HTML, CSS and Bootstrap
-- Statistical data analysis using Python
+Aplicación de escritorio para organizar tareas por estado y prioridad. Distingue las tareas vencidas de las próximas a vencer y registra los cambios en una bitácora. La prueba de integración comprueba que editar una tarea conserve su fecha de creación.
 
-I am continuously strengthening my skills in backend development, SQL and web systems design.
+**Java · Swing · JDBC · MySQL**  
+[Esquema de datos](https://github.com/Luis-GH-78/task-manager-java/blob/main/esquema.sql) · [Prueba de integración](https://github.com/Luis-GH-78/task-manager-java/blob/main/test/Integracion.java)
 
----
+### [Sistema de cobro de estacionamiento](https://github.com/Luis-GH-78/parking-management-system)
 
-## 🛠️ Languages & Tools
+Calcula tarifas por tipo de vehículo, aplica descuentos y determina el cambio. Separé las reglas de cobro de la interfaz para probar casos como una entrada a las 23:30 y una salida a las 00:31, que genera dos horas de cobro.
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c,html,css,bootstrap,flask,mysql,sqlite,git,github&perline=6" />
-</p>
+**Java · Swing · Programación orientada a objetos**  
+[Lógica de cobro](https://github.com/Luis-GH-78/parking-management-system/blob/main/src/Sistema_de_Cobro/CalcularEstacionamiento.java) · [Casos de prueba](https://github.com/Luis-GH-78/parking-management-system/blob/main/test/Pruebas.java)
 
----
+### [Portal académico IDSSI](https://github.com/Luis-GH-78/idss-web-portal)
 
-## 📌 Projects
+Sitio de siete páginas para explorar el plan de estudios, las instalaciones y los perfiles docentes. Incluye navegación adaptable a móviles, controles de teclado y un formulario de demostración para aspirantes.
 
-- 🔐 **Login System with Flask & MySQL**  
-  Authentication system with session handling and database connection.
+**JavaScript · Bootstrap · Vite · HTML y CSS**  
+[Interfaz compartida](https://github.com/Luis-GH-78/idss-web-portal/blob/main/js/interfaz.js) · [Configuración de Vite](https://github.com/Luis-GH-78/idss-web-portal/blob/main/vite.config.js)
 
-- 🗂️ **Web Application with Database**  
-  Backend-oriented web system using Flask and SQL databases.
+## En qué estoy trabajando
 
-- 📝 **CRUD Applications**  
-  Create, Read, Update and Delete operations with Flask.
-
-- 📊 **Statistics Practices with Python**  
-  Data analysis and statistical computations.
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Luis-GH-78&show_icons=true&theme=tokyonight" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Luis-GH-78&theme=tokyonight" />
-</p>
-
----
-
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Luis-GH-78&theme=tokyo-night" />
-</p>
-
----
-
-## 🎯 Current Focus
-
-- Backend development with Python and Flask  
-- SQL and relational database design  
-- Building complete web systems  
-- Applying statistics in real-world scenarios  
-
----
-
-## 📫 Contact
-
-- GitHub: https://github.com/Luis-GH-78
-
----
-
-⭐ *This profile reflects my learning journey and continuous growth as a backend developer.*
+Estoy profundizando en el desarrollo de aplicaciones web con Java y Apache Tomcat, el diseño de bases de datos relacionales y las pruebas de integración.
